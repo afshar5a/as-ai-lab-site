@@ -1,50 +1,31 @@
-# Afshar Sanam AI Lab — Website
+# Afshar Sanam AI Lab — Public Research Site
+### Computational Economics, AI Systems Architecture & Structural Modeling
 
-This repository hosts the public website for:
+**Founder & Research Lead:** [Afshar Sanam](https://github.com/afshar5a)
 
-**Afshar Sanam AI Lab**  
-Computational Economics, AI Systems Architecture & Structural Modeling
+This repository contains the static HTML and CSS website for Afshar Sanam AI Lab, an independent research initiative exploring how architectural decisions, computational constraints and scaling dynamics shape the economic behavior of intelligent systems.
 
----
+## Research Areas
 
-## Purpose
+- AI Systems Economics
+- Economic Signal Research
+- Optimization & Structural Modeling
 
-The site presents applied research exploring:
+## Site Purpose
 
-- AI systems economics
-- Computational macro-level signal modeling
-- Structural optimization under constraint
-- Economic behavior of intelligent systems
+The website introduces the lab's research direction, analytical frameworks and independent experiments. The React-based research website is maintained in [as-ai-lab](https://github.com/afshar5a/as-ai-lab).
 
-It serves as the public-facing research portal.
+## Repository Structure
 
----
+- `index.html` — main research website
+- `styles.css` — website styling
+- `ai-systems-economics.html`, `economic-signal-research.html`, `optimization-and-structural-modeling.html` — research-area page files
+- `CNAME` — custom-domain configuration
 
 ## Tech Stack
 
-- Static HTML
-- CSS
-- Hosted via GitHub Pages
-- Custom domain managed through Namecheap DNS
+HTML · CSS · GitHub Pages
 
----
+## Independence
 
-## Structure
-
-```
-index.html
-styles.css
-assets/
-```
-
----
-
-## Deployment
-
-This site is deployed using GitHub Pages and linked to a custom domain via Namecheap Advanced DNS configuration.
-
----
-
-## Independence Statement
-
-This site reflects independent research and does not use confidential or employer information.
+Afshar Sanam AI Lab is an independent research initiative. No confidential or proprietary employer information is used.
